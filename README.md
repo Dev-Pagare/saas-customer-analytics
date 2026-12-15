@@ -1,5 +1,7 @@
 ﻿# Customer Churn & Revenue-at-Risk Analysis
 
+**Live Interactive Dashboard:** https://saas-customer-analytics-kqkgbop99cvahc6dojvvsg.streamlit.app/
+
 Analysis of customer churn drivers, subscriber segmentation, and monthly recurring revenue (MRR) at risk using **SQL (SQLite)**, **Python (Pandas, Scikit-learn, Seaborn)**, **Power BI**, and **Streamlit**.
 
 *Dataset: IBM Telco Customer Churn (`data/telco.csv`, 7,043 raw rows -> 7,032 rows after removing 11 blank `TotalCharges` entries), used as a recurring-revenue subscription proxy.*
